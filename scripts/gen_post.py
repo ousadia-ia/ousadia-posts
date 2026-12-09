@@ -4,8 +4,9 @@ Uso:
   python3 scripts/gen_post.py posts/AAAA-MM-DD-semana.json
 
 Cada post no JSON: {"slug", "date", "theme", "kicker", "lines", "caption", "alt"}
-- theme: laranja | negativo | creme | branco (cores do Manual da Marca)
-- lines: linhas da frase; linhas entre *asteriscos* saem na cor de destaque.
+- theme: laranja | negativo | creme | branco | pessego
+- lines: linhas da frase. *linha* = cor de destaque; "+ linha" = verde (ganho);
+  "! linha" = vermelho (perda). Verde/vermelho só em posts de números, e nunca em fundo laranja.
 A imagem sai em posts/<date>-<slug>.jpg
 """
 import json
@@ -16,14 +17,18 @@ from xml.sax.saxutils import escape
 
 from PIL import Image, ImageFont
 
-# Manual da Marca OusadIA
-ORANGE, INK, CREAM, WHITE, GREY = "#FF4D00", "#0E0B1A", "#FFF4EC", "#FFFFFF", "#4A4458"
+# Manual da Marca OusadIA + paleta de apoio (doc "ousadIA — Apresentação da Anti-Agência")
+ORANGE, INK, CREAM, WHITE = "#FF4D00", "#0E0B1A", "#FFF4EC", "#FFFFFF"
+ORANGE_DARK, ORANGE_LIGHT = "#C93C00", "#FFD9C4"   # laranja escuro: texto laranja sobre fundo claro
+GREY_WARM = "#6E6875"
+GREEN, RED = "#1E9E5A", "#D92D20"                  # só para ganho (+) e perda (!) em posts de números
 THEMES = {
-    #           fundo   texto  destaque  balão   pontos  salto   "ousad" "IA"    apoio
-    "laranja":  (ORANGE, INK,   CREAM,    INK,    CREAM,  CREAM,  INK,    CREAM,  INK),
-    "negativo": (INK,    WHITE, ORANGE,   ORANGE, CREAM,  CREAM,  WHITE,  ORANGE, CREAM),
-    "creme":    (CREAM,  INK,   ORANGE,   INK,    ORANGE, ORANGE, INK,    ORANGE, GREY),
-    "branco":   (WHITE,  INK,   ORANGE,   INK,    ORANGE, ORANGE, INK,    ORANGE, GREY),
+    #            fundo         texto  destaque      balão   pontos  salto   "ousad" "IA"         apoio
+    "laranja":  (ORANGE,       INK,   CREAM,        INK,    CREAM,  CREAM,  INK,    CREAM,       INK),
+    "negativo": (INK,          WHITE, ORANGE,       ORANGE, CREAM,  CREAM,  WHITE,  ORANGE,      CREAM),
+    "creme":    (CREAM,        INK,   ORANGE_DARK,  INK,    ORANGE, ORANGE, INK,    ORANGE,      GREY_WARM),
+    "branco":   (WHITE,        INK,   ORANGE_DARK,  INK,    ORANGE, ORANGE, INK,    ORANGE,      GREY_WARM),
+    "pessego":  (ORANGE_LIGHT, INK,   ORANGE_DARK,  INK,    ORANGE, ORANGE, INK,    ORANGE_DARK, INK),
 }
 BLACK_FONT = "/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf"
 W = H = 1080
@@ -57,8 +62,15 @@ def text_width(text, size):
 
 def render(post, out_dir):
     bg, fg, hi, bub, dots, jump, wm1, wm2, aux = THEMES[post["theme"]]
-    lines = [(l.strip("*"), hi if l.startswith("*") and l.endswith("*") else fg)
-             for l in post["lines"]]
+    def color(l):
+        if l.startswith("*") and l.endswith("*"):
+            return l.strip("*"), hi
+        if l.startswith("+ "):   # número de ganho
+            return l[2:], GREEN
+        if l.startswith("! "):   # número de perda
+            return l[2:], RED
+        return l, fg
+    lines = [color(l) for l in post["lines"]]
     top, bottom = 260, 880
     n = len(lines)
     widest = max(text_width(t, 100) for t, _ in lines)
