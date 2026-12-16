@@ -22,12 +22,12 @@ Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Stat
 
 **Variedade:** 6 nichos, os 7 pilares (um por dia) e o Portfólio uma vez só. Nenhum post repete as ideias já usadas: velório da venda, caixinha de leite "DESAPARECIDA", 22h47, domingo 7h12, "Digite 1", "Post bonito não paga aluguel", relatório × lado e 30 por mês.
 **Fio da semana:** é a semana antes do Natal, então quatro conceitos usam objetos de fim de ano (presente, recesso, cartão, meia). Cada um tem a sua piada e a sua imagem-símbolo.
-**Estáticos:** como são uma imagem só, a assinatura entra como **faixa laranja no rodapé** da própria cena (símbolo do balão com o ponto que salta, frase de fechamento e "feito por ousadIA"). Carrosséis e Reels terminam na cena laranja cheia.
+**Estáticos:** como são uma imagem só, a assinatura entra como **faixa no rodapé** da própria cena (símbolo do balão com o ponto que salta, frase de fechamento e "feito por ousadIA"). Carrosséis e Reels terminam numa cena de assinatura cheia. **Cores (pedido do Hudson em 16/12): variar os temas da paleta, com o laranja como acento.** Na semana: creme, tinta, pêssego, branco e um só fundo laranja (o carrossel de terça 22/12).
 **Números:** todos os valores são exemplos hipotéticos e aparecem assim na legenda.
 
 **Cauda de estilo para todos os prompts** (já incluída em cada um): *photorealistic, cinematic, natural light, subtle surreal touch, muted desaturated palette, orange #FF4D00 used only as a single accent, 35mm film grain, shallow depth of field, no real brands, no logos, no recognizable people.*
 
-**Cena final padrão (carrossel e Reels):** gerar com `scripts/gen_post.py`, ou com o prompt abaixo trocando só a frase.
+**Cena final padrão (carrossel e Reels):** gerar com `scripts/gen_assinatura.py`, que tem os temas da paleta (laranja, tinta, creme, branco, pêssego) e o destaque no trecho final da frase. O prompt abaixo era para o fundo laranja e fica só como referência.
 > Prompt: *"Flat solid orange #FF4D00 background, minimal brand end card, centered white speech-bubble icon with two small dots inside and a third larger dot jumping out of the bubble, bold Archivo Black white headline text "[FRASE]", small text at the bottom "feito por ousadIA", clean, lots of negative space, [9:16 ou 4:5] aspect ratio."* No Reels, o ponto salta em animação de 1 s.
 
 ---
@@ -74,7 +74,7 @@ Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Stat
 - Prompt: *"End of a supermarket aisle, shelves almost empty, one single minimalist orange #FF4D00 package glowing in a beam of natural window light, shelf tag reading "Resposta na hora. Não vende em pacote.", an empty shopping cart parked beside it, calm and hopeful mood, photorealistic, cinematic, subtle surreal touch, muted palette, no real brands, 4:5 aspect ratio."*
 
 **Slide 8 — Assinatura**
-- Fundo laranja, símbolo do balão com o ponto que salta, **"Responder quando der custa caro."** e "feito por ousadIA".
+- Fundo creme (tema creme, "custa caro." em laranja escuro), símbolo do balão com o ponto que salta, **"Responder quando der custa caro."** e "feito por ousadIA".
 
 **Legenda**
 ```
@@ -118,7 +118,7 @@ Coragem para fazer diferente.
 - Cena: recepção elegante de uma clínica de harmonização, à noite, luzes apagadas e árvore de Natal piscando ao fundo. No balcão, um presente perfeito com laço laranja. O cartão pendurado no laço está em foco. Ao lado, um celular com a tela acesa e uma mensagem sem resposta.
 - Texto na cena (cartão do presente): **"De: seu anúncio. Para: a clínica vizinha."**
 - Texto secundário (tela do celular, pequeno): "Oi, tem horário essa semana?"
-- Rodapé: faixa laranja com o símbolo, **"Pare de dar cliente de presente."** e "feito por ousadIA".
+- Rodapé: faixa tinta (tema negativo, "de presente." em laranja) com o símbolo, **"Pare de dar cliente de presente."** e "feito por ousadIA".
 - Prompt: *"Elegant aesthetic clinic reception at night, lights off, a softly blinking Christmas tree in the background, on the marble counter a perfectly wrapped gift box with a large orange #FF4D00 satin bow, a handwritten gift tag in sharp focus reading "De: seu anúncio. Para: a clínica vizinha.", next to it a smartphone with a lit screen showing an unanswered chat message "Oi, tem horário essa semana?", moody window light from the street, photorealistic, cinematic, subtle surreal touch, muted desaturated palette, orange only as accent, 35mm film grain, shallow depth of field, no real brands, no people, 4:5 aspect ratio. Leave the bottom 15% calm for a footer band."*
 
 **Legenda**
@@ -201,7 +201,7 @@ Coragem para fazer diferente.
 - Texto na cena (carimbo no envelope): **"Respondido · 31/12 · 23h58"** · (crachá do balão): **"Nina SDR"**
 - Prompt: *"Same style clinic reception at night with fireworks outside, but the floor is clean, a glowing orange #FF4D00 3D chat bubble with a small name badge reading "Nina SDR" floats above the counter and stamps each incoming envelope with a red-orange ink stamp reading "Respondido · 31/12 · 23h58", neat stack of answered envelopes, warm calm light, photorealistic, cinematic, magical realism, 9:16."*
 
-**Cena 11 (2,5 s) — Assinatura** — Fundo laranja, o ponto salta do balão, **"Sua clínica tira férias. Seu atendimento, não."** e "feito por ousadIA".
+**Cena 11 (2,5 s) — Assinatura** — Fundo tinta (tema negativo, "Seu atendimento, não." em laranja), o ponto salta do balão, **"Sua clínica tira férias. Seu atendimento, não."** e "feito por ousadIA".
 
 **Legenda**
 ```
@@ -284,7 +284,7 @@ Coragem para fazer diferente.
 - Prompt: *"Two people sitting side by side on a gym bench at night, seen from behind or in soft profile with no recognizable faces, a laptop open between them, a smartphone on the bench showing an orange #FF4D00 chat reply bubble and the text "Respondido às 21h14.", warm practical light, sense of partnership, photorealistic, cinematic, 4:5 aspect ratio."*
 
 **Slide 8 — Assinatura**
-- Fundo laranja, símbolo, **"O dinheiro não some no anúncio. Some no silêncio."** e "feito por ousadIA".
+- Fundo pêssego ("Some no silêncio." em laranja escuro), símbolo, **"O dinheiro não some no anúncio. Some no silêncio."** e "feito por ousadIA".
 
 **Legenda**
 ```
@@ -331,7 +331,7 @@ Coragem para fazer diferente.
 - Cena: mesa de consultório médico ao fim do dia: estetoscópio, receituário, xícara fria. No centro, um cartão de Natal brilhante, aberto, do lado de um envelope laranja. Atrás, um relatório impresso de 48 páginas com poeira e um celular com mensagens não lidas.
 - Texto na cena (cartão): **"Boas festas! Seu contrato renova em janeiro."**
 - Texto secundário (capa do relatório, pequeno): "Relatório de alcance · 48 páginas"
-- Rodapé: faixa laranja com o símbolo, **"Agência manda cartão. A gente senta do lado."** e "feito por ousadIA".
+- Rodapé: faixa branca ("A gente senta do lado." em laranja escuro) com o símbolo, **"Agência manda cartão. A gente senta do lado."** e "feito por ousadIA".
 - Prompt: *"Doctor's office desk at the end of the day, stethoscope, prescription pad, a cold cup of coffee, in the center a glossy open Christmas greeting card with gold foil stars and printed text in sharp focus "Boas festas! Seu contrato renova em janeiro.", an orange #FF4D00 envelope beside it, behind it a thick dusty printed report with the cover "Relatório de alcance · 48 páginas", a smartphone face up with unread chat notifications, warm late-afternoon window light, photorealistic, cinematic, dry satirical mood, subtle surreal touch, muted palette, orange only as accent, 35mm film grain, no real brands, no logos, no people, 4:5 aspect ratio. Leave the bottom 15% calm for a footer band."*
 
 **Legenda**
@@ -412,7 +412,7 @@ Coragem para fazer diferente.
 - Prompt: *"Same long meeting table in bright morning light, the dentist at the head of the table now has someone sitting right beside her with a laptop, both seen from behind or with no recognizable faces, a glowing orange #FF4D00 3D chat bubble sits on the table with a small badge reading "Nina SDR · Recepção", other chairs have open laptops, a name card in focus reading "Cadeira ao lado: ocupada.", warm hopeful mood, photorealistic, cinematic, 4:5 aspect ratio."*
 
 **Slide 8 — Assinatura**
-- Fundo laranja, símbolo, **"Você não precisa ocupar todas as cadeiras."** e "feito por ousadIA".
+- Fundo laranja (o único da semana; "as cadeiras." em creme), símbolo, **"Você não precisa ocupar todas as cadeiras."** e "feito por ousadIA".
 
 **Legenda**
 ```
@@ -461,7 +461,7 @@ Coragem para fazer diferente.
 - Cena: recepção de clínica de estética decorada para o Natal. Uma meia de veludo laranja, pendurada na prateleira, transborda de boletos e carnês com carimbo "VENCIDO". Uma etiqueta de presente amarrada na meia.
 - Texto na cena (etiqueta): **"Pendurado desde março."**
 - Texto secundário (carimbo nos boletos): "VENCIDO"
-- Rodapé: faixa laranja com o símbolo, **"A gente cobra por você. Com educação."** e "feito por ousadIA".
+- Rodapé: faixa creme ("Com educação." em laranja escuro) com o símbolo, **"A gente cobra por você. Com educação."** e "feito por ousadIA".
 - Prompt: *"Aesthetic clinic reception decorated for Christmas, a single orange #FF4D00 velvet Christmas stocking hanging from a wooden shelf, overflowing with paper bills and payment booklets stamped "VENCIDO", some bills fallen on the floor, a handwritten gift tag tied to the stocking in sharp focus reading "Pendurado desde março.", soft natural window light, cozy but ironic mood, photorealistic, cinematic, subtle surreal touch, muted desaturated palette, orange only as the stocking accent, 35mm film grain, no real brands, no people, 4:5 aspect ratio. Leave the bottom 15% calm for a footer band."*
 
 **Legenda**
@@ -506,4 +506,4 @@ Coragem para fazer diferente.
 
 1. Aprovar ou ajustar os 7 conceitos.
 2. Gerar as cenas com os prompts (Reels em 9:16; carrosséis e estáticos em 4:5). Conferir se o texto em português saiu certo na imagem; se não sair, gere a cena sem texto que o Claude aplica na montagem.
-3. Enviar as imagens e os vídeos para o Claude montar as assinaturas, a faixa laranja dos estáticos e o agendamento no Buffer (12:00, horário de São Paulo).
+3. Enviar as imagens e os vídeos para o Claude montar as assinaturas, as faixas dos estáticos e o agendamento no Buffer (12:00, horário de São Paulo).

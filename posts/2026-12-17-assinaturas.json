@@ -1,9 +1,9 @@
 [
-  {"slug": "corredor-do-atendimento", "date": "2026-12-17", "tipo": "carrossel", "frase": "Responder quando der custa caro."},
-  {"slug": "o-presente", "date": "2026-12-18", "tipo": "estatico", "frase": "Pare de dar cliente de presente."},
-  {"slug": "o-recesso", "date": "2026-12-19", "tipo": "reels", "frase": "Sua clínica\ntira férias.\nSeu atendimento,\nnão."},
-  {"slug": "a-pesagem-anual", "date": "2026-12-20", "tipo": "carrossel", "frase": "O dinheiro não some no anúncio.\nSome no silêncio."},
-  {"slug": "cartao-de-natal-da-agencia", "date": "2026-12-21", "tipo": "estatico", "frase": "Agência manda cartão.\nA gente senta do lado."},
-  {"slug": "a-reuniao-de-equipe", "date": "2026-12-22", "tipo": "carrossel", "frase": "Você não precisa ocupar todas as cadeiras."},
-  {"slug": "a-meia-de-natal", "date": "2026-12-23", "tipo": "estatico", "frase": "A gente cobra por você.\nCom educação."}
+  {"slug": "corredor-do-atendimento", "date": "2026-12-17", "tipo": "carrossel", "tema": "creme", "frase": "Responder quando der\n*custa caro.*"},
+  {"slug": "o-presente", "date": "2026-12-18", "tipo": "estatico", "tema": "negativo", "frase": "Pare de dar cliente\n*de presente.*"},
+  {"slug": "o-recesso", "date": "2026-12-19", "tipo": "reels", "tema": "negativo", "frase": "Sua clínica\ntira férias.\n*Seu atendimento,*\n*não.*"},
+  {"slug": "a-pesagem-anual", "date": "2026-12-20", "tipo": "carrossel", "tema": "pessego", "frase": "O dinheiro não some no anúncio.\n*Some no silêncio.*"},
+  {"slug": "cartao-de-natal-da-agencia", "date": "2026-12-21", "tipo": "estatico", "tema": "branco", "frase": "Agência manda cartão.\n*A gente senta do lado.*"},
+  {"slug": "a-reuniao-de-equipe", "date": "2026-12-22", "tipo": "carrossel", "tema": "laranja", "frase": "Você não precisa\nocupar todas\n*as cadeiras.*"},
+  {"slug": "a-meia-de-natal", "date": "2026-12-23", "tipo": "estatico", "tema": "creme", "frase": "A gente cobra por você.\n*Com educação.*"}
 ]
