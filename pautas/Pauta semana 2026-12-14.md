@@ -1,7 +1,7 @@
 # Pauta da semana — 17 a 23/12/2026 (planejada para 14 a 20/12)
 
 Instagram @ousadia.ia · 7 posts · um por dia às 12:00 (São Paulo)
-Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Status: **aprovada pelo Hudson em 16/12**. As datas foram empurradas 3 dias (os posts de 14 e 15/12 não saíram), e a ordem continua a mesma.
+Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Status: **aprovada pelo Hudson e agendada no Buffer em 16/12** (Instagram, 12:00, de 17 a 23/12). As datas foram empurradas 3 dias (os posts de 14 e 15/12 não saíram), e a ordem continua a mesma.
 
 **Versão que vai ao ar (decisão do Hudson em 16/12):** sem geração de imagens por enquanto. Os 7 posts foram feitos no padrão de texto sobre fundo (`scripts/gen_post.py` + `posts/2026-12-17-semana.json`), com os mesmos conceitos e legendas e as cores variadas da paleta. O Reels "O recesso" virou um carrossel de 7 slides. Estáticos em 1080×1080 e carrosséis em 1080×1350. As cenas e os prompts abaixo ficam guardados para quando houver imagens.
 
