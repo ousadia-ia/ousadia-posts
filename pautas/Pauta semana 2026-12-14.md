@@ -1,19 +1,24 @@
-# Pauta da semana — 14 a 20/12/2026
+# Pauta da semana — 17 a 23/12/2026 (planejada para 14 a 20/12)
 
 Instagram @ousadia.ia · 7 posts · um por dia às 12:00 (São Paulo)
-Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Status: **aguardando aprovação do Hudson**.
+Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Status: **aprovada pelo Hudson em 16/12**. As datas foram empurradas 3 dias (os posts de 14 e 15/12 não saíram), e a ordem continua a mesma.
+
+**Peças de marca já geradas** (repositório ousadia-posts, pasta `posts/`, com `scripts/gen_assinatura.py` + `posts/2026-12-17-assinaturas.json`):
+- Slides finais 4:5 dos carrosséis: `2026-12-17-corredor-do-atendimento-assinatura.jpg`, `2026-12-20-a-pesagem-anual-assinatura.jpg`, `2026-12-22-a-reuniao-de-equipe-assinatura.jpg`
+- Cena final do Reels em 9:16: `2026-12-19-o-recesso-assinatura.jpg` e `.mp4` (3 s, o ponto salta do balão e a frase entra)
+- Faixas de rodapé dos estáticos (1080×200, para os 15% de baixo da imagem 4:5): `2026-12-18-o-presente-faixa.png`, `2026-12-21-cartao-de-natal-da-agencia-faixa.png`, `2026-12-23-a-meia-de-natal-faixa.png`
 
 ## Visão geral
 
 | Data | Formato | Pilar | Nicho | Conceito |
 |---|---|---|---|---|
-| Seg 14/12 | Carrossel (8) | Provocação | Clínica de estética | **Corredor do Atendimento**: uma gôndola de supermercado só com os produtos do "responder quando der". |
-| Ter 15/12 | Estático | Dor no bolso | Harmonização facial | **O presente**: na recepção fechada, um presente embrulhado com o cartão "De: seu anúncio. Para: a clínica vizinha." |
-| Qua 16/12 | Reels (11 cenas) | Nina SDR em ação | Cirurgia plástica | **O recesso**: a clínica fecha para as festas e as mensagens se acumulam como cartas de Natal até virarem avalanche. |
-| Qui 17/12 | Carrossel (8) | Faça a conta | Academia / estúdio premium | **A pesagem anual**: a conta da pergunta sem resposta feita com objetos da academia, até a balança marcar "−R$ 230.400". |
-| Sex 18/12 | Estático | Anti agência | Clínica médica | **O cartão de Natal da agência**: "Boas festas! Seu contrato renova em janeiro." |
-| Sáb 19/12 | Carrossel (8) | Time ao lado | Consultório odontológico | **A reunião de equipe**: uma mesa enorme em que todos os crachás dizem "você". |
-| Dom 20/12 | Estático | Portfólio (Agente de Cobrança) | Clínica de estética | **A meia de Natal**: uma meia laranja cheia de boletos vencidos, com a etiqueta "Pendurado desde março." |
+| Qui 17/12 | Carrossel (8) | Provocação | Clínica de estética | **Corredor do Atendimento**: uma gôndola de supermercado só com os produtos do "responder quando der". |
+| Sex 18/12 | Estático | Dor no bolso | Harmonização facial | **O presente**: na recepção fechada, um presente embrulhado com o cartão "De: seu anúncio. Para: a clínica vizinha." |
+| Sáb 19/12 | Reels (11 cenas) | Nina SDR em ação | Cirurgia plástica | **O recesso**: a clínica fecha para as festas e as mensagens se acumulam como cartas de Natal até virarem avalanche. |
+| Dom 20/12 | Carrossel (8) | Faça a conta | Academia / estúdio premium | **A pesagem anual**: a conta da pergunta sem resposta feita com objetos da academia, até a balança marcar "−R$ 230.400". |
+| Seg 21/12 | Estático | Anti agência | Clínica médica | **O cartão de Natal da agência**: "Boas festas! Seu contrato renova em janeiro." |
+| Ter 22/12 | Carrossel (8) | Time ao lado | Consultório odontológico | **A reunião de equipe**: uma mesa enorme em que todos os crachás dizem "você". |
+| Qua 23/12 | Estático | Portfólio (Agente de Cobrança) | Clínica de estética | **A meia de Natal**: uma meia laranja cheia de boletos vencidos, com a etiqueta "Pendurado desde março." |
 
 **Variedade:** 6 nichos, os 7 pilares (um por dia) e o Portfólio uma vez só. Nenhum post repete as ideias já usadas: velório da venda, caixinha de leite "DESAPARECIDA", 22h47, domingo 7h12, "Digite 1", "Post bonito não paga aluguel", relatório × lado e 30 por mês.
 **Fio da semana:** é a semana antes do Natal, então quatro conceitos usam objetos de fim de ano (presente, recesso, cartão, meia). Cada um tem a sua piada e a sua imagem-símbolo.
@@ -27,7 +32,7 @@ Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Stat
 
 ---
 
-## 1. Segunda 14/12 — Carrossel — "Corredor do Atendimento"
+## 1. Quinta 17/12 — Carrossel — "Corredor do Atendimento"
 
 - **Formato:** carrossel, 8 slides, 4:5
 - **Pilar:** Provocação · **Nicho:** clínica de estética
@@ -103,7 +108,7 @@ Coragem para fazer diferente.
 
 ---
 
-## 2. Terça 15/12 — Estático — "O presente"
+## 2. Sexta 18/12 — Estático — "O presente"
 
 - **Formato:** estático, 4:5
 - **Pilar:** Dor no bolso · **Nicho:** harmonização facial
@@ -150,7 +155,7 @@ Coragem para fazer diferente.
 
 ---
 
-## 3. Quarta 16/12 — Reels — "O recesso"
+## 3. Sábado 19/12 — Reels — "O recesso"
 
 - **Formato:** Reels, 9:16, cerca de 28 s, sem fala, só trilha (sugestão: música natalina de caixinha de música que vai desafinando)
 - **Pilar:** Nina SDR em ação · **Nicho:** cirurgia plástica
@@ -236,7 +241,7 @@ Coragem para fazer diferente.
 
 ---
 
-## 4. Quinta 17/12 — Carrossel — "A pesagem anual"
+## 4. Domingo 20/12 — Carrossel — "A pesagem anual"
 
 - **Formato:** carrossel, 8 slides, 4:5
 - **Pilar:** Faça a conta · **Nicho:** academia / estúdio premium
@@ -316,7 +321,7 @@ Coragem para fazer diferente.
 
 ---
 
-## 5. Sexta 18/12 — Estático — "O cartão de Natal da agência"
+## 5. Segunda 21/12 — Estático — "O cartão de Natal da agência"
 
 - **Formato:** estático, 4:5
 - **Pilar:** Anti agência · **Nicho:** clínica médica
@@ -365,7 +370,7 @@ Coragem para fazer diferente.
 
 ---
 
-## 6. Sábado 19/12 — Carrossel — "A reunião de equipe"
+## 6. Terça 22/12 — Carrossel — "A reunião de equipe"
 
 - **Formato:** carrossel, 8 slides, 4:5
 - **Pilar:** Time ao lado · **Nicho:** consultório odontológico
@@ -446,7 +451,7 @@ Coragem para fazer diferente.
 
 ---
 
-## 7. Domingo 20/12 — Estático — "A meia de Natal"
+## 7. Quarta 23/12 — Estático — "A meia de Natal"
 
 - **Formato:** estático, 4:5
 - **Pilar:** Portfólio (Agente de Cobrança) · **Nicho:** clínica de estética
