@@ -3,7 +3,9 @@
 Instagram @ousadia.ia · 7 posts · um por dia às 12:00 (São Paulo)
 Linha criativa: sátira cinematográfica (Guia de Copy, seções 4, 5 e 6). Status: **aprovada pelo Hudson em 16/12**. As datas foram empurradas 3 dias (os posts de 14 e 15/12 não saíram), e a ordem continua a mesma.
 
-**Peças de marca já geradas** (repositório ousadia-posts, pasta `posts/`, com `scripts/gen_assinatura.py` + `posts/2026-12-17-assinaturas.json`):
+**Versão que vai ao ar (decisão do Hudson em 16/12):** sem geração de imagens por enquanto. Os 7 posts foram feitos no padrão de texto sobre fundo (`scripts/gen_post.py` + `posts/2026-12-17-semana.json`), com os mesmos conceitos e legendas e as cores variadas da paleta. O Reels "O recesso" virou um carrossel de 7 slides. Estáticos em 1080×1080 e carrosséis em 1080×1350. As cenas e os prompts abaixo ficam guardados para quando houver imagens.
+
+**Peças de marca já geradas (para a versão com cenas)** (repositório ousadia-posts, pasta `posts/`, com `scripts/gen_assinatura.py` + `posts/2026-12-17-assinaturas.json`):
 - Slides finais 4:5 dos carrosséis: `2026-12-17-corredor-do-atendimento-assinatura.jpg`, `2026-12-20-a-pesagem-anual-assinatura.jpg`, `2026-12-22-a-reuniao-de-equipe-assinatura.jpg`
 - Cena final do Reels em 9:16: `2026-12-19-o-recesso-assinatura.jpg` e `.mp4` (3 s, o ponto salta do balão e a frase entra)
 - Faixas de rodapé dos estáticos (1080×200, para os 15% de baixo da imagem 4:5): `2026-12-18-o-presente-faixa.png`, `2026-12-21-cartao-de-natal-da-agencia-faixa.png`, `2026-12-23-a-meia-de-natal-faixa.png`

@@ -1,0 +1,321 @@
+[
+  {
+    "slug": "corredor-do-atendimento",
+    "date": "2026-12-17",
+    "format": "carrossel",
+    "theme": "creme",
+    "kicker": "Provocação",
+    "caption": "Corredor 7. Atendimento.\nTudo em oferta.\n\nRespondo Quando Der®. Validade vencida.\nVou Ver e Te Retorno®. Caixa vazia.\nDesculpa a Demora®. Uso diário.\nLead Congelado®. Perguntou o preço em março.\n\nNinguém compra isso de propósito.\nMas toda semana alguém passa no caixa com o carrinho cheio.\n\nE a conta não vem no cupom.\nVem na cliente que perguntou o valor da sessão\ne agendou com quem respondeu primeiro.\n\nAgência te vende pacote fechado e vai embora.\nA gente monta o atendimento que a sua clínica precisa\ne fica do seu lado até ele responder na hora.\n\nResposta na hora não vende em pacote.\n\nCoragem para fazer diferente.\n\n#ousadia #clinicadeestetica #atendimentowhatsapp #inteligenciaartificial #empreendedorismo #donodeclinica",
+    "slides": [
+      {
+        "lines": [
+          "Corredor 7:",
+          "Atendimento.",
+          "*Tudo em oferta.*"
+        ],
+        "alt": "Fundo creme: Corredor 7: Atendimento. Tudo em oferta."
+      },
+      {
+        "lines": [
+          "Respondo",
+          "Quando Der®"
+        ],
+        "alt": "Respondo Quando Der®. Validade vencida desde ontem.",
+        "body": "Validade: vencida desde ontem. A cliente não espera até amanhã."
+      },
+      {
+        "lines": [
+          "Vou Ver e",
+          "Te Retorno®"
+        ],
+        "alt": "Vou Ver e Te Retorno®. Embalagem vazia.",
+        "body": "Embalagem vazia. O retorno nunca vem junto."
+      },
+      {
+        "lines": [
+          "Desculpa",
+          "a Demora®"
+        ],
+        "alt": "Desculpa a Demora®. Uso diário.",
+        "body": "Uso diário. Não devolve a cliente que já agendou em outro lugar."
+      },
+      {
+        "lines": [
+          "Lead",
+          "Congelado®"
+        ],
+        "alt": "Lead Congelado®. Perguntou o preço em março.",
+        "body": "Perguntou o preço em março. Continua no freezer."
+      },
+      {
+        "lines": [
+          "Resposta",
+          "*na hora.*"
+        ],
+        "alt": "Fundo preto: Resposta na hora. Não vende em pacote.",
+        "body": "Não vende em pacote. A gente monta com você e fica do seu lado até funcionar.",
+        "theme": "negativo"
+      },
+      {
+        "lines": [
+          "Responder",
+          "quando der",
+          "*custa caro.*"
+        ],
+        "alt": "Fundo preto: Responder quando der custa caro. Coragem para fazer diferente.",
+        "theme": "negativo"
+      }
+    ]
+  },
+  {
+    "slug": "o-presente",
+    "date": "2026-12-18",
+    "format": "estatico",
+    "theme": "negativo",
+    "kicker": "Dor no bolso",
+    "caption": "De: seu anúncio.\nPara: a clínica vizinha.\n\nEla viu o seu anúncio.\nMandou mensagem às 21h.\nPerguntou se tinha horário essa semana.\n\nNinguém respondeu.\nÀs 21h20, outra clínica respondeu.\n\nVocê pagou pelo clique.\nA vizinha ficou com a agenda.\n\nAgência te entrega o anúncio e mostra quantas pessoas viram.\nA gente mostra quantas viraram agenda.\nE fica do seu lado para que a resposta saia na hora.\n\nNeste Natal, pare de dar cliente de presente.\n\nCoragem para fazer diferente.\n\n#ousadia #harmonizacaofacial #trafegopago #atendimentowhatsapp #inteligenciaartificial #donodeclinica",
+    "lines": [
+      "De: seu anúncio.",
+      "Para: a clínica",
+      "*vizinha.*"
+    ],
+    "alt": "Fundo preto com o texto: De: seu anúncio. Para: a clínica vizinha. Logo da ousadIA."
+  },
+  {
+    "slug": "o-recesso",
+    "date": "2026-12-19",
+    "format": "carrossel",
+    "theme": "branco",
+    "kicker": "Nina SDR",
+    "caption": "Fechado para as festas.\nVoltamos 05/01.\n\nNo dia 23, a primeira mensagem.\n\"Oi! Quanto custa a consulta?\"\n\nNo dia 26, mais vinte.\nNo réveillon, uma às 23h58: \"Oi, alguém aí?\"\n\nNinguém estava.\n\nEm 5 de janeiro a porta abriu.\nE a resposta mais comum foi:\n\"Obrigada, já marquei em outra clínica.\"\n\nDezembro é quando muita gente decide.\nQuem decide no recesso não espera janeiro.\n\nAgência te deseja boas festas e volta em fevereiro.\nA gente deixa a Nina SDR atendendo no recesso:\nresponde, tira a dúvida e oferece os horários de janeiro.\nE a gente fica do seu lado para ajustar cada conversa.\n\nSua clínica tira férias.\nSeu atendimento, não.\n\nCoragem para fazer diferente.\n\n#ousadia #cirurgiaplastica #atendimentowhatsapp #inteligenciaartificial #ninasdr #donodeclinica",
+    "slides": [
+      {
+        "lines": [
+          "Fechado para",
+          "as festas.",
+          "*Voltamos 05/01.*"
+        ],
+        "alt": "Fundo branco: Fechado para as festas. Voltamos 05/01."
+      },
+      {
+        "lines": [
+          "23/12."
+        ],
+        "alt": "23/12. Oi! Quanto custa a consulta? Ninguém responde.",
+        "body": "\"Oi! Quanto custa a consulta?\" Ninguém responde."
+      },
+      {
+        "lines": [
+          "26/12."
+        ],
+        "alt": "26/12. Mais vinte mensagens esperando janeiro.",
+        "body": "Mais vinte mensagens. Todas esperando janeiro."
+      },
+      {
+        "lines": [
+          "31/12, 23h58."
+        ],
+        "alt": "31/12, 23h58. Oi, alguém aí? Ninguém estava.",
+        "body": "\"Oi, alguém aí?\" Ninguém estava."
+      },
+      {
+        "lines": [
+          "05/01."
+        ],
+        "alt": "05/01. Obrigada, já marquei em outra clínica.",
+        "body": "A clínica abre. A resposta mais comum: \"Obrigada, já marquei em outra clínica.\""
+      },
+      {
+        "lines": [
+          "Enquanto isso,",
+          "*a Nina SDR*",
+          "*respondia.*"
+        ],
+        "alt": "Fundo preto: Enquanto isso, a Nina SDR respondia.",
+        "body": "Na hora, no recesso, às 23h58. Tira a dúvida e oferece os horários de janeiro.",
+        "theme": "negativo"
+      },
+      {
+        "lines": [
+          "Sua clínica",
+          "tira férias.",
+          "*Seu atendimento,*",
+          "*não.*"
+        ],
+        "alt": "Fundo preto: Sua clínica tira férias. Seu atendimento, não.",
+        "theme": "negativo"
+      }
+    ]
+  },
+  {
+    "slug": "a-pesagem-anual",
+    "date": "2026-12-20",
+    "format": "carrossel",
+    "theme": "pessego",
+    "kicker": "Faça a conta",
+    "caption": "21h14.\nA esteira está desligada, o estúdio está fechado.\nMas o celular acende:\n\"Oi, quanto é o plano anual?\"\n\nFaz a conta comigo (exemplo hipotético):\n1 plano anual: R$ 4.800.\n4 perguntas sem resposta por mês.\nR$ 19.200 por mês.\nR$ 230.400 por ano.\n\nÉ o único peso que a sua academia perde\nsem ninguém comemorar.\n\nE não é falta de aluno interessado.\nÉ falta de alguém respondendo às 21h14.\n\nAgência te mostra alcance, curtida e seguidor novo.\nA gente senta do seu lado e mostra outra conta:\nquantas perguntas viraram matrícula.\n\nO dinheiro não some no anúncio.\nSome no silêncio.\n\nCoragem para fazer diferente.\n\n#ousadia #academia #studiodepilates #gestaodeacademia #inteligenciaartificial #atendimentowhatsapp",
+    "slides": [
+      {
+        "lines": [
+          "A pesagem",
+          "anual da sua",
+          "*academia.*"
+        ],
+        "alt": "Fundo pêssego: A pesagem anual da sua academia."
+      },
+      {
+        "lines": [
+          "21h14."
+        ],
+        "alt": "21h14. Oi, quanto é o plano anual? Ninguém responde.",
+        "body": "\"Oi, quanto é o plano anual?\" O estúdio está fechado. Ninguém responde."
+      },
+      {
+        "lines": [
+          "1 plano anual:",
+          "*R$ 4.800.*"
+        ],
+        "alt": "1 plano anual: R$ 4.800, valor de exemplo.",
+        "body": "Valor de exemplo. Faça a conta com o seu."
+      },
+      {
+        "lines": [
+          "4 perguntas",
+          "sem resposta",
+          "*por mês.*"
+        ],
+        "alt": "4 perguntas sem resposta por mês."
+      },
+      {
+        "lines": [
+          "! −R$ 19.200",
+          "por mês."
+        ],
+        "alt": "Menos R$ 19.200 por mês.",
+        "body": "4 × R$ 4.800."
+      },
+      {
+        "lines": [
+          "! −R$ 230.400",
+          "por ano."
+        ],
+        "alt": "Menos R$ 230.400 por ano.",
+        "body": "O único peso que a sua academia perde sem ninguém comemorar."
+      },
+      {
+        "lines": [
+          "O dinheiro não",
+          "some no anúncio.",
+          "*Some no silêncio.*"
+        ],
+        "alt": "Fundo creme: O dinheiro não some no anúncio. Some no silêncio.",
+        "theme": "creme"
+      }
+    ]
+  },
+  {
+    "slug": "cartao-de-natal-da-agencia",
+    "date": "2026-12-21",
+    "format": "estatico",
+    "theme": "branco",
+    "kicker": "Anti agência",
+    "caption": "Chegou o cartão.\nEstrelinha dourada, papel brilhante.\n\n\"Boas festas!\nSeu contrato renova em janeiro.\"\n\nFoi a mensagem mais rápida que a agência mandou no ano.\n\nDo lado, o relatório de 48 páginas que ninguém abriu.\nNa tela, as mensagens de pacientes que ninguém respondeu.\n\nO modelo é esse:\nassina, recebe um PDF por mês e paga a fatura.\nQuando algo não funciona, você descobre sozinho.\n\nA gente não quer ser isso.\n\nA gente senta do seu lado, olha as conversas reais,\najusta toda semana e mostra o que virou agenda.\nE só cresce se a sua clínica crescer.\n\nAgência manda cartão.\nA gente senta do lado.\n\nCoragem para fazer diferente.\n\n#ousadia #clinicamedica #marketingmedico #gestaodeclinica #inteligenciaartificial #empreendedorismo",
+    "lines": [
+      "\"Boas festas!",
+      "Seu contrato renova",
+      "em janeiro.\"",
+      "*— sua agência*"
+    ],
+    "alt": "Fundo branco com o texto: Boas festas! Seu contrato renova em janeiro. Assinado: sua agência. Logo da ousadIA."
+  },
+  {
+    "slug": "a-reuniao-de-equipe",
+    "date": "2026-12-22",
+    "format": "carrossel",
+    "theme": "creme",
+    "kicker": "Time ao lado",
+    "caption": "Reunião de equipe.\nDoze cadeiras.\nUm crachá em cada uma.\n\nRecepção: você.\nVendas: você.\nFinanceiro: você.\nMarketing: você.\n\nA única cadeira com outro nome está vazia.\n\"Agência: volto no fim do mês.\"\n\nEnquanto você atende na cadeira do consultório,\no orçamento de ontem espera retorno,\no WhatsApp acumula mensagens\ne o financeiro fica para as 23h.\n\nGrande clínica tem time.\nConsultório pequeno tem você.\n\nA gente veio ocupar a cadeira ao lado:\na Nina SDR na recepção, 24 horas,\ne gente de verdade pensando o seu consultório como se fosse nosso.\n\nVocê não precisa ocupar todas as cadeiras.\n\nCoragem para fazer diferente.\n\n#ousadia #odontologia #consultorioodontologico #gestaoodontologica #inteligenciaartificial #empreendedorismo",
+    "slides": [
+      {
+        "lines": [
+          "Reunião",
+          "de equipe.",
+          "*Presentes: só você.*"
+        ],
+        "alt": "Fundo creme: Reunião de equipe. Presentes: só você."
+      },
+      {
+        "lines": [
+          "Recepção:",
+          "*você.*"
+        ],
+        "alt": "Recepção: você.",
+        "body": "Respondendo WhatsApp entre um paciente e outro."
+      },
+      {
+        "lines": [
+          "Vendas:",
+          "*você.*"
+        ],
+        "alt": "Vendas: você.",
+        "body": "O orçamento de terça ainda esperando retorno."
+      },
+      {
+        "lines": [
+          "Financeiro:",
+          "*você.*"
+        ],
+        "alt": "Financeiro: você.",
+        "body": "Expediente começa às 23h."
+      },
+      {
+        "lines": [
+          "Marketing:",
+          "*você.*"
+        ],
+        "alt": "Marketing: você.",
+        "body": "Gravando story no horário do almoço."
+      },
+      {
+        "lines": [
+          "Agência:",
+          "*volto no fim*",
+          "*do mês.*"
+        ],
+        "alt": "Agência: volto no fim do mês.",
+        "body": "A única cadeira com outro nome. Vazia."
+      },
+      {
+        "lines": [
+          "Cadeira ao lado:",
+          "*ocupada.*"
+        ],
+        "alt": "Cadeira ao lado: ocupada.",
+        "body": "A Nina SDR na recepção, 24 horas. E gente de verdade pensando o seu consultório com você."
+      },
+      {
+        "lines": [
+          "Você não precisa",
+          "ocupar todas",
+          "*as cadeiras.*"
+        ],
+        "alt": "Fundo laranja: Você não precisa ocupar todas as cadeiras.",
+        "theme": "laranja"
+      }
+    ]
+  },
+  {
+    "slug": "a-meia-de-natal",
+    "date": "2026-12-23",
+    "format": "estatico",
+    "theme": "pessego",
+    "kicker": "Agente de Cobrança",
+    "caption": "A meia de Natal da recepção está cheia.\n\nNão de presente.\nDe boleto.\n\nA parcela de março.\nO pacote de sessões que ficou pela metade.\nO \"pago semana que vem\" de agosto.\n\nPendurado desde março.\n\nNinguém cobrou.\nNão por descuido.\nPorque cobrar dá trabalho, dá vergonha\ne sempre tem uma cliente para atender primeiro.\n\nEsse dinheiro já é seu.\nSó não chegou.\n\nO Agente de Cobrança faz esse papel:\nlembra no dia certo, no tom da sua clínica,\ncom educação, sem constrangimento e sem você precisar mandar mensagem.\n\nAgência te vende mais anúncio para trazer cliente nova.\nA gente começa pelo dinheiro que já está na meia.\n\nCoragem para fazer diferente.\n\n#ousadia #clinicadeestetica #gestaofinanceira #cobranca #inteligenciaartificial #donodeclinica",
+    "lines": [
+      "Pendurado",
+      "desde março.",
+      "*Ninguém cobrou.*"
+    ],
+    "alt": "Fundo pêssego com o texto: Pendurado desde março. Ninguém cobrou. Logo da ousadIA."
+  }
+]
